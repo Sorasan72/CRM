@@ -1,0 +1,137 @@
+body {
+    background-color: #E5E5E5;
+    position: relative;
+    z-index: 0;
+}
+
+.header {
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    background: #FFFFFF;
+    box-shadow: 0px 9.03012px 27.0904px rgba(176, 190, 197, 0.32), 0px 3.38629px 5.64383px rgba(176, 190, 197, 0.32);
+}
+
+.header__img {
+    margin-right: 53px;
+}
+
+.header__search {
+    width: 581px;
+    padding: 12px 16px;
+    border: none;
+    outline: none;
+    border: 1px solid rgba(51, 51, 51, 0.2);
+}
+
+.main {
+    padding-block: 40px;
+    padding-inline: 20px;
+}
+
+.main__title {
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 33px;
+    /* identical to box height */
+    display: flex;
+    align-items: center;
+    /* black */
+    color: #333333;
+}
+
+.main__table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+td {
+
+    border-bottom: 3px solid #E5E5E5;
+}
+
+
+.main__hcol {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 16px;
+    color: #B0B0B0;
+    justify-content: center; 
+}
+
+.ord__row {
+
+    background-color: white;
+    padding: 20px;
+    justify-content: center;
+}
+
+.ord__bcol {
+    padding-block: 20px; 
+    padding-inline: 10px;
+    text-align: center;  
+}
+
+.main__load {
+    height: 300px;
+    margin-bottom: 40px;
+    background-color: #FFFFFF;
+    background-image: url(../img/load.png);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.main__btn {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 12px 26px;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    border: 1px solid #9873FF;
+    color: #9873FF;
+}
+
+.main__btn span {
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 19px;
+}
+
+/* .modal__form__back {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-color: #f5f6f5;
+    z-index: 10;
+}
+
+.modal__form {
+    width: 500px;
+    display: flex;
+    align-items: center;
+    height: 400px;
+    position: absolute;
+    inset-block-start: 160px; 
+    inset-inline-end: 290px; 
+    padding: 10px;
+    background-color: #b11c1c;
+    
+}
+
+form {
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+} */
+
+button, .pointer {
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
+
