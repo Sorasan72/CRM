@@ -112,14 +112,29 @@ edit__form.addEventListener("submit", async (event) => {
 
     if (editing__id === null) return;
 
+    const name = edit__name.value
+    const surname = edit__surname.value
+    const fathername = edit__fathername.value
+    const contacts = []
+    const phone = edit__phone.value
+    const email = edit__email.value 
+
+    if (!name || !surname || !fathername) {
+        alert('Заполните все поля')
+        return
+    }
+    if (phone.value !== '') {
+        contacts.push({ type: 'phone', value: phone })
+    }
+    if (email.value !== '') {
+        contacts.push({ type: 'email', value: email })
+    }
+
     const updated__user = {
-        name: edit__name.value,
-        surname: edit__surname.value,
-        lastName: edit__fathername.value,
-        contacts: [
-            { type: 'phone', value: edit__phone.value },
-            { type: 'email', value: edit__email.value }
-        ]   
+        name: name,
+        surname: surname,
+        lastName: fathername,
+        contacts: contacts  
     };
 
     await edit__user(editing__id, updated__user);
