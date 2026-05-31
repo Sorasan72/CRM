@@ -19,15 +19,23 @@
     </header>
     <main class="main">
         <h1 class="main__title">Клиенты</h1>
+        <ul class="main__row">
+            <li class="main__hcol pointer" id="sort__id">ID</li>
+            <li class="main__hcol pointer" id="sort__fio">Фамилия, имя, отчество</li>
+            <li class="main__hcol pointer" id="sort__createdAt">Дата и время создания</li>
+            <li class="main__hcol pointer" id="sort__updatedAt">Последнее изменение</li>
+            <li class="main__hcol">Контакты</li>
+            <li class="main__hcol">Действия</li>
+        </ul>
         <table class="main__table">
-            <tr class="main__row">
+            <!-- <tr class="main__row">
                 <th class="main__hcol pointer" id="sort__id">ID</th>
                 <th class="main__hcol pointer" id="sort__fio">Фамилия, имя, отчество</th>
                 <th class="main__hcol pointer" id="sort__createdAt">Дата и время создания</th>
                 <th class="main__hcol pointer" id="sort__updatedAt">Последнее изменение</th>
                 <th class="main__hcol">Контакты</th>
                 <th class="main__hcol">Действия</th>
-            </tr>
+            </tr> -->
             <!-- <tr class="ord__row">
                 <td class="ord__bcol"></td>
                 <td class="ord__bcol"></td>
@@ -43,17 +51,37 @@
           <path d="M14.5 8C16.71 8 18.5 6.21 18.5 4C18.5 1.79 16.71 0 14.5 0C12.29 0 10.5 1.79 10.5 4C10.5 6.21 12.29 8 14.5 8ZM5.5 6V3H3.5V6H0.5V8H3.5V11H5.5V8H8.5V6H5.5ZM14.5 10C11.83 10 6.5 11.34 6.5 14V16H22.5V14C22.5 11.34 17.17 10 14.5 10Z" fill="#9873FF"/>
           </svg>
            <span>Добавить клиента</span></button>
-            <!-- <div class="modal__form__back"> -->
-                <div class="modal__form hidden">
+            <div class="modal__form__back hidden">
+                <div class="modal__form ">
+                    
                     <form action="" class="form">
-                        <input type="text" id="input__name" placeholder="Enter name">
-                        <input type="text" id="input__surname" placeholder="Enter surname">
-                        <input type="text" id="input__fathername" placeholder="Enter fathername">
-                        <button type="submit" class="add__button">create user</button>
+                        <h2>Добавить пользователя</h2>
+                        <input type="text" id="input__name" placeholder="Введите имя">
+                        <input type="text" id="input__surname" placeholder="Введите фамилию">
+                        <input type="text" id="input__fathername" placeholder="Введите отчество">
+                        <input type="tel" id="input__phone" placeholder="Введите контактный телефон">
+                        <input type="email" id="input__email" placeholder="Введите адрес эл. почты">
+                        <button type="submit" class="add__user__button">Добавить</button>
                     </form>
+                    <button class="close__btn">✕</button>
                 </div>
-            <!-- </div> -->
-           
+            </div>
+            
+            <div class="modal__edit__form__back hidden">
+                <div class="modal__edit__form ">
+                    
+                    <form action="" class="edit__form">
+                        <h2>Изменить данные</h2>
+                        <input type="text" id="edit__name" placeholder="Введите имя">
+                        <input type="text" id="edit__surname" placeholder="Введите фамилию">
+                        <input type="text" id="edit__fathername" placeholder="Введите отчество">
+                        <input type="tel" id="edit__phone" placeholder="Введите контактный телефон">
+                        <input type="email" id="edit__email" placeholder="Введите адрес эл. почты">
+                        <button type="submit" class="add__edit__button">Сохранить</button>
+                    </form>
+                    <button class="close__btn">✕</button>
+                </div>
+            </div>
            
     </main>
 

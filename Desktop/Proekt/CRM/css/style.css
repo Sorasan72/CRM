@@ -2,7 +2,10 @@ body {
     background-color: #E5E5E5;
     position: relative;
     z-index: 0;
+    
 }
+
+
 
 .header {
     display: flex;
@@ -47,21 +50,32 @@ body {
 }
 
 td {
-
     border-bottom: 3px solid #E5E5E5;
 }
 
+.main__row {
+    margin: 0 auto;
+    padding-block: 10px;
+    padding-inline: 10px;
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    /* gap: 130px; */
+}
 
 .main__hcol {
+
+    padding-inline: 12px;
     font-weight: 400;
     font-size: 12px;
     line-height: 16px;
     color: #B0B0B0;
-    justify-content: center; 
+    text-align: center;
+
 }
 
 .ord__row {
-
     background-color: white;
     padding: 20px;
     justify-content: center;
@@ -73,14 +87,11 @@ td {
     text-align: center;  
 }
 
-.main__load {
-    height: 300px;
-    margin-bottom: 40px;
-    background-color: #FFFFFF;
-    background-image: url(../img/load.png);
-    background-position: center;
-    background-repeat: no-repeat;
-}
+/* .ord__bcol:last-child {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+} */
 
 .main__btn {
     display: flex;
@@ -100,35 +111,94 @@ td {
     line-height: 19px;
 }
 
-/* .modal__form__back {
-    position: relative;
-    width: 100%;
-    height: 100%;
-    background-color: #f5f6f5;
-    z-index: 10;
-}
+.modal__form__back, .modal__edit__form__back {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
 
-.modal__form {
-    width: 500px;
     display: flex;
     align-items: center;
-    height: 400px;
-    position: absolute;
-    inset-block-start: 160px; 
-    inset-inline-end: 290px; 
-    padding: 10px;
-    background-color: #b11c1c;
-    
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.441) ;
+    z-index: 1;
 }
 
-form {
+.modal__form, .modal__edit__form {
+    width: 500px;
+    display: flex;
+    justify-content: center;
+
+    align-items: center;
+    min-height: 500px;
+    position: absolute;
+    /* inset-block-start: 160px; 
+    inset-inline-end: 500px;  */
+    padding: 10px;
+    background-color: white;
+    z-index: 2;
+  
+}
+
+.close__btn {
+    margin-bottom: 480px;
+    background-color: white;
+    border: none;
+    border-radius: 3px;
+}
+
+.delete__btn, .edit__btn {
+    background-color: inherit;
+    color: #7b7a7a;
+    text-decoration: underline;
+    border: none;
+    padding: 10px;
+}
+
+.delete__btn:hover, .edit__btn:hover {
+    color: #333333;
+}
+
+.edit__btn::before {
+    content: '✏️';
+}
+
+.delete__btn::before {
+    content: '❌';
+}
+
+
+.add__user__button, .add__edit__button {
+    background-color: #9873FF;
+    color: white;
+    border: none;
+    padding: 10px;
+}
+
+.add__user__button:hover, .add__edit__button:hover {
+    background-color: #6f43e9;
+}
+
+.form, .edit__form {
+    width: 300px;
     margin: 0 auto;
     display: flex;
     flex-direction: column;
-} */
+    justify-content: center;
+    gap: 10px;
+}
+
 
 button, .pointer {
     cursor: pointer;
+}
+
+input {
+    
+    padding: 10px;
+    border: none;
+    border-bottom: 1px solid #B0B0B0;
 }
 
 .hidden {
