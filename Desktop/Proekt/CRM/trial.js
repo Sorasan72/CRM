@@ -5,19 +5,26 @@ const add__phone = document.querySelector("#input__phone")
 const add__email = document.querySelector("#input__email")
 
 const modal__form__back = document.querySelector(".modal__form__back")
+const edit__modal = document.querySelector(".modal__edit__form__back")
 const form = document.querySelector(".form")
 const add__button = document.querySelector(".main__btn")
 add__button.addEventListener('click', () => {
     modal__form__back.classList.remove('hidden')
-
+    
 })
 
 const close__btn = document.querySelector(".close__btn")
 close__btn.addEventListener("click", () => {
+    edit__modal.classList.add('hidden')
     modal__form__back.classList.add('hidden')
+    
+})
+const close__edit__btn = document.querySelector(".close__edit__btn")
+close__edit__btn.addEventListener("click", () => {
+    edit__modal.classList.add('hidden')
+    
 })
 
-const edit__modal = document.querySelector(".modal__edit__form__back")
 const edit__form = document.querySelector(".edit__form")
 const edit__name = document.querySelector("#edit__name")
 const edit__surname = document.querySelector("#edit__surname")

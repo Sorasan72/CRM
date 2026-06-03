@@ -141,7 +141,7 @@ td {
   
 }
 
-.close__btn {
+.close__btn, .close__edit__btn {
     margin-bottom: 480px;
     background-color: white;
     border: none;
